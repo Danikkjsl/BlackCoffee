@@ -2,8 +2,8 @@
 /* Спільні стилі BlackCoffe */
 
 :root {
-    --blue: #7ea5f8;
-    --blue-dark: #1d4ed8;
+    --blue: #a66b45;
+    --blue-dark: #75452c;
     --dark: #111827;
     --text: #1f2937;
     --muted: #6b7280;
@@ -75,7 +75,7 @@ button { font: inherit; }
     object-fit: contain;
 }
 
-/* Оновлена навігаційна панель */
+/* Навігація */
 
 .site-nav {
     display: flex;
@@ -98,7 +98,7 @@ button { font: inherit; }
 .site-nav a:hover,
 .site-nav a.active {
     color: var(--blue-dark);
-    background: #edf3ff;
+    background: #f7eee8;
 }
 
 .site-nav a.active::after {
@@ -124,9 +124,9 @@ button { font: inherit; }
     gap: 8px;
     min-height: 44px;
     padding: 0 13px;
-    border: 1px solid #dbe5f7;
+    border: 1px solid #ead8ca;
     border-radius: 10px;
-    background: #f3f6fc;
+    background: #f7eee8;
     color: var(--blue-dark);
     font-size: 14px;
     font-weight: 700;
@@ -340,7 +340,7 @@ button { font: inherit; }
     height: 48px;
     margin-bottom: 18px;
     border-radius: 13px;
-    background: #edf3ff;
+    background: #f7eee8;
     color: var(--blue);
     font-size: 24px;
 }
@@ -371,9 +371,9 @@ button { font: inherit; }
     justify-content: space-between;
     gap: 28px;
     padding: clamp(26px, 4vw, 44px);
-    border: 1px solid #dbe5f7;
+    border: 1px solid #ead8ca;
     border-radius: 22px;
-    background: #f3f6fc;
+    background: #f7eee8;
 }
 
 .home-cta > div { max-width: 750px; }
@@ -432,7 +432,7 @@ button { font: inherit; }
 
     .site-nav a.active {
         border-radius: 8px;
-        background: #edf3ff;
+        background: #f7eee8;
     }
 
     .home-hero {
