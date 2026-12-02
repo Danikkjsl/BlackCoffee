@@ -1,8 +1,9 @@
+
 /* Спільні стилі BlackCoffe */
 
 :root {
-    --blue: #7ea5f8;
-    --blue-dark: #1d4ed8;
+    --blue: #a66b45;
+    --blue-dark: #75452c;
     --dark: #111827;
     --text: #1f2937;
     --muted: #6b7280;
@@ -131,10 +132,10 @@ button {
     gap: 8px;
     min-height: 44px;
     padding: 0 13px;
-    border: 1px solid #dbeafe;
+    border: 1px solid #ead8ca;
     border-radius: 10px;
-    background: #eff6ff;
-    color: #1d4ed8;
+    background: #f7eee8;
+    color: var(--blue-dark);
     font-size: 14px;
     font-weight: 700;
     white-space: nowrap;
@@ -368,7 +369,7 @@ button {
     height: 48px;
     margin-bottom: 18px;
     border-radius: 13px;
-    background: #eff6ff;
+    background: #f7eee8;
     color: var(--blue);
     font-size: 24px;
 }
@@ -399,9 +400,9 @@ button {
     justify-content: space-between;
     gap: 28px;
     padding: clamp(26px, 4vw, 44px);
-    border: 1px solid #dbeafe;
+    border: 1px solid #ead8ca;
     border-radius: 22px;
-    background: #eff6ff;
+    background: #f7eee8;
 }
 
 .home-cta > div {
@@ -493,7 +494,7 @@ button {
 
     .site-nav a.active {
         border-radius: 8px;
-        background: #eff6ff;
+        background: #f7eee8;
     }
 
     .home-hero {
