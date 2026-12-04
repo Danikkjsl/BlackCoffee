@@ -641,3 +641,408 @@ button {
         flex-direction: column;
     }
 }
+
+/* ==========================================
+   ФОРМА ЗАПИСУ НА ДІАГНОСТИКУ
+========================================== */
+
+.booking-section {
+    padding: 80px 5%;
+    background: #fff;
+}
+
+.booking-container {
+    width: min(900px, 100%);
+    margin: auto;
+}
+
+.booking-heading {
+    max-width: 650px;
+    margin: 0 auto 38px;
+    text-align: center;
+}
+
+.booking-heading h2 {
+    margin: 0 0 14px;
+    color: var(--dark);
+    font-size: clamp(28px, 3.5vw, 42px);
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.booking-heading p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 15px;
+}
+
+/* Контейнер форми */
+
+#diagnosticForm {
+    padding: clamp(20px, 4vw, 38px);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    background: #fff;
+    box-shadow: var(--shadow);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 20px;
+}
+
+.form-group {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group-full {
+    grid-column: 1 / -1;
+}
+
+.form-group > label,
+.form-group legend {
+    color: var(--dark);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.form-group input:not([type="radio"]):not([type="checkbox"]),
+.form-group textarea {
+    width: 100%;
+    min-height: 50px;
+    padding: 13px 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    outline: none;
+    background: #fff;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 14px;
+    transition: border-color .2s, box-shadow .2s;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #9ca3af;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(166, 107, 69, .12);
+}
+
+.form-group textarea {
+    min-height: 115px;
+    resize: none;
+    overflow: hidden;
+    line-height: 1.6;
+}
+
+/* Успешна валідація */
+
+.form-group input.is-valid,
+.form-group textarea.is-valid {
+    border-color: #16a34a !important;
+    padding-right: 42px;
+    background-color: #fafffb;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2316a34a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 4 4L19 6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 13px center;
+    background-size: 19px;
+}
+
+/* Помилка */
+
+.form-group input.is-invalid,
+.form-group textarea.is-invalid {
+    border-color: #dc2626 !important;
+    background-color: #fffafa;
+}
+
+.error-message {
+    margin: 0;
+    color: #dc2626;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.error-message[hidden] {
+    display: none;
+}
+
+/* Тип кавомашини */
+
+.form-group fieldset {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+
+.form-group legend {
+    margin-bottom: 13px;
+}
+
+.radio-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.radio-item {
+    display: inline-flex;
+    min-height: 45px;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 15px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: #fff;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: border-color .2s, background .2s, color .2s;
+}
+
+.radio-item:hover {
+    border-color: var(--blue);
+}
+
+.radio-item:has(input:checked) {
+    border-color: var(--blue);
+    background: #faf5f0;
+    color: var(--blue-dark);
+}
+
+.radio-item input {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: var(--blue);
+    cursor: pointer;
+}
+
+/* Згода */
+
+.checkbox-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+}
+
+.checkbox-item input {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    margin-top: 2px;
+    accent-color: var(--blue);
+    cursor: pointer;
+}
+
+.checkbox-item label {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.6;
+    cursor: pointer;
+}
+
+#agreement.is-invalid {
+    outline: 2px solid #dc2626;
+    outline-offset: 3px;
+}
+
+/* Кнопка */
+
+.form-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+#submitBtn {
+    width: 100%;
+    min-height: 54px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 11px;
+    background: var(--blue);
+    color: #fff;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .2s, transform .2s, opacity .2s;
+}
+
+#submitBtn:hover {
+    background: var(--blue-dark);
+    transform: translateY(-2px);
+}
+
+#submitBtn.is-passive {
+    background: #a1a1aa;
+    opacity: .75;
+}
+
+#submitBtn.is-passive:hover {
+    background: #71717a;
+    opacity: 1;
+}
+
+.form-note {
+    margin: 0;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* ==========================================
+   МОДАЛЬНЕ ВІКНО
+========================================== */
+
+.success-modal[hidden] {
+    display: none;
+}
+
+.success-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(17, 24, 39, .55);
+    backdrop-filter: blur(5px);
+}
+
+.modal-content {
+    width: min(440px, 100%);
+    padding: 38px 30px;
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    background: #fff;
+    box-shadow: 0 25px 70px rgba(0, 0, 0, .18);
+    text-align: center;
+    animation: modalAppear .25s ease;
+}
+
+@keyframes modalAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(.97);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.modal-icon {
+    display: flex;
+    width: 64px;
+    height: 64px;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: #dcfce7;
+    color: #16a34a;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.modal-content h3 {
+    margin: 0 0 12px;
+    color: var(--dark);
+    font-size: 25px;
+}
+
+.modal-content p {
+    margin: 0 0 24px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+#closeModalBtn {
+    width: 100%;
+    min-height: 48px;
+    border: none;
+    border-radius: 10px;
+    background: var(--blue);
+    color: #fff;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .2s;
+}
+
+#closeModalBtn:hover {
+    background: var(--blue-dark);
+}
+
+/* ==========================================
+   АДАПТИВНІСТЬ ФОРМИ
+========================================== */
+
+@media (max-width: 650px) {
+    .booking-section {
+        padding: 55px 5%;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .form-group-full {
+        grid-column: auto;
+    }
+
+    #diagnosticForm {
+        padding: 22px 17px;
+        border-radius: 16px;
+    }
+
+    .booking-heading {
+        margin-bottom: 28px;
+    }
+
+    .radio-group {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .radio-item {
+        justify-content: flex-start;
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .modal-content {
+        padding: 30px 22px;
+    }
+}
+
+@media (max-width: 360px) {
+    .radio-group {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Доступний клавіатурний фокус */
+
+#diagnosticForm button:focus-visible,
+#diagnosticForm input:focus-visible,
+#diagnosticForm textarea:focus-visible,
+#closeModalBtn:focus-visible {
+    outline: 3px solid rgba(166, 107, 69, .35);
+    outline-offset: 3px;
+}

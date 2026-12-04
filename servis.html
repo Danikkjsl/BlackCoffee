@@ -44,6 +44,8 @@
 </header>
 
 <main>
+
+    <!-- Головний блок сервісу -->
     <section class="hero">
         <div class="hero-text">
             <span class="badge">Сервісний центр кавомашин</span>
@@ -83,6 +85,7 @@
         </div>
     </section>
 
+    <!-- Про компанію -->
     <section class="about section">
         <div class="section-title">
             <span class="section-label">BlackCoffe</span>
@@ -124,6 +127,7 @@
         </div>
     </section>
 
+    <!-- Бренди -->
     <section class="brands section">
         <div class="section-title">
             <span class="section-label">Наші спеціалізації</span>
@@ -159,17 +163,228 @@
         </div>
     </section>
 
+    <!-- Форма запису на діагностику -->
+    <section class="booking-section" id="booking"
+             aria-labelledby="booking-heading">
+
+        <div class="booking-container">
+
+            <div class="booking-heading">
+                <span class="section-label">Онлайн-запис</span>
+                <h2 id="booking-heading">Записатись на діагностику</h2>
+                <p>
+                    Заповніть форму, щоб записатися на ремонт або діагностику.
+                    Опишіть проблему, а наш спеціаліст зв'яжеться з вами.
+                </p>
+            </div>
+
+            <form id="diagnosticForm" name="diagnosticForm" novalidate>
+
+                <div class="form-grid">
+
+                    <!-- Ім'я -->
+                    <div class="form-group">
+                        <label for="username">Ім'я та прізвище *</label>
+                        <input
+                            type="text"
+                            id="username"
+                            name="username"
+                            placeholder="Наприклад: Данило Захарків"
+                            autocomplete="name"
+                            aria-describedby="usernameError"
+                            aria-invalid="false"
+                            required
+                        >
+                        <p id="usernameError" class="error-message"
+                           role="alert" hidden></p>
+                    </div>
+
+                    <!-- Телефон -->
+                    <div class="form-group">
+                        <label for="phone">Номер телефону *</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="+380XXXXXXXXX"
+                            autocomplete="tel"
+                            aria-describedby="phoneError"
+                            aria-invalid="false"
+                            required
+                        >
+                        <p id="phoneError" class="error-message"
+                           role="alert" hidden></p>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label for="email">Електронна пошта *</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="example@gmail.com"
+                            autocomplete="email"
+                            aria-describedby="emailError"
+                            aria-invalid="false"
+                            required
+                        >
+                        <p id="emailError" class="error-message"
+                           role="alert" hidden></p>
+                    </div>
+
+                    <!-- Модель -->
+                    <div class="form-group">
+                        <label for="deviceModel">Бренд та модель кавомашини *</label>
+                        <input
+                            type="text"
+                            id="deviceModel"
+                            name="deviceModel"
+                            placeholder="Наприклад: DeLonghi Magnifica S"
+                            aria-describedby="deviceModelError"
+                            aria-invalid="false"
+                            required
+                        >
+                        <p id="deviceModelError" class="error-message"
+                           role="alert" hidden></p>
+                    </div>
+
+                    <!-- Тип кавомашини -->
+                    <fieldset class="form-group form-group-full"
+                              aria-describedby="deviceTypeError">
+
+                        <legend>Тип кавомашини *</legend>
+
+                        <div class="radio-group">
+
+                            <label class="radio-item" for="device-auto">
+                                <input type="radio" id="device-auto"
+                                       name="deviceType" value="Автоматична">
+                                <span>Автоматична</span>
+                            </label>
+
+                            <label class="radio-item" for="device-manual">
+                                <input type="radio" id="device-manual"
+                                       name="deviceType" value="Ріжкова">
+                                <span>Ріжкова</span>
+                            </label>
+
+                            <label class="radio-item" for="device-professional">
+                                <input type="radio" id="device-professional"
+                                       name="deviceType" value="Професійна">
+                                <span>Професійна</span>
+                            </label>
+
+                            <label class="radio-item" for="device-capsule">
+                                <input type="radio" id="device-capsule"
+                                       name="deviceType" value="Капсульна">
+                                <span>Капсульна</span>
+                            </label>
+
+                            <label class="radio-item" for="device-other">
+                                <input type="radio" id="device-other"
+                                       name="deviceType" value="Інша">
+                                <span>Інша</span>
+                            </label>
+
+                        </div>
+
+                        <p id="deviceTypeError" class="error-message"
+                           role="alert" hidden></p>
+                    </fieldset>
+
+                    <!-- Опис проблеми -->
+                    <div class="form-group form-group-full">
+                        <label for="message">Опис несправності *</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="4"
+                            placeholder="Опишіть проблему. Наприклад: кавомашина не подає воду, не вмикається або не готує каву..."
+                            aria-describedby="messageError"
+                            aria-invalid="false"
+                            required
+                        ></textarea>
+                        <p id="messageError" class="error-message"
+                           role="alert" hidden></p>
+                    </div>
+
+                    <!-- Згода -->
+                    <div class="form-group form-group-full">
+                        <div class="checkbox-item">
+                            <input
+                                type="checkbox"
+                                id="agreement"
+                                name="agreement"
+                                aria-describedby="agreementError"
+                                aria-invalid="false"
+                                required
+                            >
+                            <label for="agreement">
+                                Я погоджуюсь на обробку персональних даних
+                                відповідно до політики конфіденційності *
+                            </label>
+                        </div>
+
+                        <p id="agreementError" class="error-message"
+                           role="alert" hidden></p>
+                    </div>
+
+                    <!-- Кнопка -->
+                    <div class="form-actions form-group-full">
+                        <button type="submit" id="submitBtn" class="is-passive">
+                            Записатись на діагностику
+                        </button>
+                        <p class="form-note">
+                            * Обов'язкові для заповнення поля
+                        </p>
+                    </div>
+
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Контактний блок -->
     <section class="contact-cta">
         <div class="contact-cta-text">
             <span class="section-label">Потрібна допомога?</span>
             <h2>Повернімо вашій кавомашині робочий стан</h2>
-            <p>Зв’яжіться з нами, щоб обговорити діагностику та ремонт.</p>
+            <p>Зв'яжіться з нами, щоб обговорити діагностику та ремонт.</p>
         </div>
 
-        <a class="cta-button" href="tel:+380989412027">Зателефонувати</a>
+        <a class="cta-button" href="tel:+380989412027">
+            Зателефонувати
+        </a>
     </section>
+
 </main>
 
+<!-- Модальне вікно -->
+<div id="successModal" class="success-modal"
+     role="dialog"
+     aria-modal="true"
+     aria-labelledby="modalTitle"
+     aria-describedby="modalDescription"
+     hidden>
+
+    <div class="modal-content">
+        <div class="modal-icon">✓</div>
+
+        <h3 id="modalTitle">Заявку прийнято!</h3>
+
+        <p id="modalDescription">
+            Форма успішно пройшла перевірку.
+            Наш спеціаліст зв'яжеться з вами для уточнення деталей.
+        </p>
+
+        <button type="button" id="closeModalBtn">
+            Закрити
+        </button>
+    </div>
+</div>
+
+<!-- Футер -->
 <footer class="footer">
     <a class="footer-logo" href="index.html">
         <img src="Logo.jpg" alt="" class="logo-img">
