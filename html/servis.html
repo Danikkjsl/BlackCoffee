@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="uk">
 <head>
@@ -9,14 +10,16 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="servis.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/servis.css">
 </head>
 <body>
 
 <header class="site-header">
     <div class="site-header-inner">
         <a class="site-logo" href="index.html">
-            <img src="Logo.jpg" alt="">
+            <img src="../images/Logo.jpg" alt="BlackCoffe">
             <span>BlackCoffe</span>
         </a>
 
@@ -81,7 +84,7 @@
         </div>
 
         <div class="hero-image">
-            <img src="premium.png" alt="Сервісне обслуговування кавомашин">
+            <img src="../images/premium.png" alt="Сервісне обслуговування кавомашин">
         </div>
     </section>
 
@@ -137,27 +140,27 @@
 
         <div class="brands-grid">
             <article class="brand">
-                <img src="delonghi.webp" alt="DeLonghi" loading="lazy">
+                <img src="../images/delonghi.webp" alt="DeLonghi" loading="lazy">
                 <h3>DeLonghi</h3>
             </article>
 
             <article class="brand">
-                <img src="saeco.webp" alt="Saeco" loading="lazy">
+                <img src="../images/saeco.webp" alt="Saeco" loading="lazy">
                 <h3>Saeco</h3>
             </article>
 
             <article class="brand">
-                <img src="Miletta.webp" alt="Melitta" loading="lazy">
+                <img src="../images/Miletta.webp" alt="Melitta" loading="lazy">
                 <h3>Melitta</h3>
             </article>
 
             <article class="brand">
-                <img src="Siemens.jpg" alt="Siemens" loading="lazy">
+                <img src="../images/Siemens.jpg" alt="Siemens" loading="lazy">
                 <h3>Siemens</h3>
             </article>
 
             <article class="brand">
-                <img src="Nivona.jpg" alt="Nivona" loading="lazy">
+                <img src="../images/Nivona.jpg" alt="Nivona" loading="lazy">
                 <h3>Nivona</h3>
             </article>
         </div>
@@ -182,7 +185,6 @@
 
                 <div class="form-grid">
 
-                    <!-- Ім'я -->
                     <div class="form-group">
                         <label for="username">Ім'я та прізвище *</label>
                         <input
@@ -199,7 +201,6 @@
                            role="alert" hidden></p>
                     </div>
 
-                    <!-- Телефон -->
                     <div class="form-group">
                         <label for="phone">Номер телефону *</label>
                         <input
@@ -216,7 +217,6 @@
                            role="alert" hidden></p>
                     </div>
 
-                    <!-- Email -->
                     <div class="form-group">
                         <label for="email">Електронна пошта *</label>
                         <input
@@ -233,7 +233,6 @@
                            role="alert" hidden></p>
                     </div>
 
-                    <!-- Модель -->
                     <div class="form-group">
                         <label for="deviceModel">Бренд та модель кавомашини *</label>
                         <input
@@ -249,7 +248,6 @@
                            role="alert" hidden></p>
                     </div>
 
-                    <!-- Тип кавомашини -->
                     <fieldset class="form-group form-group-full"
                               aria-describedby="deviceTypeError">
 
@@ -293,7 +291,6 @@
                            role="alert" hidden></p>
                     </fieldset>
 
-                    <!-- Опис проблеми -->
                     <div class="form-group form-group-full">
                         <label for="message">Опис несправності *</label>
                         <textarea
@@ -309,7 +306,6 @@
                            role="alert" hidden></p>
                     </div>
 
-                    <!-- Згода -->
                     <div class="form-group form-group-full">
                         <div class="checkbox-item">
                             <input
@@ -330,7 +326,6 @@
                            role="alert" hidden></p>
                     </div>
 
-                    <!-- Кнопка -->
                     <div class="form-actions form-group-full">
                         <button type="submit" id="submitBtn" class="is-passive">
                             Записатись на діагностику
@@ -387,13 +382,15 @@
 <!-- Футер -->
 <footer class="footer">
     <a class="footer-logo" href="index.html">
-        <img src="Logo.jpg" alt="" class="logo-img">
+        <img src="../images/Logo.jpg" alt="" class="logo-img">
         <span>BlackCoffe</span>
     </a>
 
     <p>© <span id="currentYear"></span> BlackCoffe. Усі права захищено.</p>
 </footer>
 
-<script src="servis.js"></script>
+<!-- JavaScript -->
+<script src="../js/servis.js" defer></script>
+
 </body>
 </html>
